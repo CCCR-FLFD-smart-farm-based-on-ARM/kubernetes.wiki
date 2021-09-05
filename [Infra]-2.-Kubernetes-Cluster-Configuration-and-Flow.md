@@ -16,3 +16,11 @@ pod, kubelet, cAdvisor, proxy로 구성
 ### 쿠버네티스에서 컨테이너 동작 Flow
 ![image](https://user-images.githubusercontent.com/86943561/129004514-91e8b0e7-621e-42b7-a0fd-5044f130053b.png)
 1. dockerfile을 작성하여 docker build 명령어로 image를 생성한 후 docker push 명령어 입력
+2. docker container가 image 형태로 docker hub에 저장
+3. kubectl 명령어로 yaml 파일 형태나 CLI 형태로 컨테이너가 실행될 수 있도록 요청
+4. kubectl 명령은 control plane으로 전달되며 rest api server가 kubernetes 관련된 명령을 받아줌
+5. scheduler가 어느 노드에서 실행하는 게 가장 좋을지 선택해서 rest api server로 응답
+6. rest api server가 선택된 node에 있는 kubelet에게 컨테이너 실행을 요청
+7. kubelet은 docker 명령어로 docker daemon에게 실제 컨테이너 실행을 요청
+8. docker daemon은 docker hub에서 container image가 있는지 검색하여 있으면 container로 실행
+kubernetes는 이렇게 동작되는 container를 pod라고 하는 단위로 관리

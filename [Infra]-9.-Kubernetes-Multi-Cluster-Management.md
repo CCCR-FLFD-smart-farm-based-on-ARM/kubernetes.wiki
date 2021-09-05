@@ -5,7 +5,7 @@
 - kubernetes를 여러 환경에 설치하더라도 해당 cluster name과 user name이 동일하지 않게 구분 지어 config 내용을 추가해 주면 context를 바꾸면서 kubectl 에서 각각의 cluster에 접속 할 수 있게 된다.
 
 ### kubeconfig 변경 방법
-- kubeconfig 파일을 사용자가 알기 쉽게 변경 할 수 있다
+- kubeconfig 파일을 사용자가 알기 쉽게 변경 할 수 있다.
 ![config](https://user-images.githubusercontent.com/86943561/132138232-92b8d06c-2ac5-4ecc-a174-396535d9603c.png)
 
 ### kubectl config 명령어

@@ -101,6 +101,9 @@ $ eksctl create cluster \
 - nodes: autoscaling을 통해서 instance를 종료해도 설정 된 개수 만큼 다시 instance가 만들어짐
 
 ### EKS 구축 확인
+- EKS 생성 중
+![eks cluster 생성 중](https://user-images.githubusercontent.com/86943561/132135192-36e42503-cba2-4d13-bd7f-cea32aba8379.png)
+
 - AWS에서 EC2 Instance 확인
 ![생성 된 ec2 확인](https://user-images.githubusercontent.com/86943561/132132755-35af10d9-1c87-4913-9dd0-ac70fcc3956a.png)
 

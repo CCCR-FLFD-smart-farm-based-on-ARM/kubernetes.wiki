@@ -4,7 +4,7 @@
 - Kubernetes 클러스터에서 실행 중인 리소스의 실시간 활동을 추적
 - 포드, 컨테이너 및 노드와 같은 리소스와 관련된 실시간 메트릭을 추적
 
-### metric server install
+### Metric Server Install
 - k9s에서 k8s cluster의 metric을 monitoring 하기 위해 metric server 설치
    - --kubelet-insecure-tls  옵션 추가
 ```

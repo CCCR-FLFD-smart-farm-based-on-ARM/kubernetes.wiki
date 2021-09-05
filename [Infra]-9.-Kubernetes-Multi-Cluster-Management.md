@@ -8,8 +8,51 @@
 - 병합된 kubeconfig 설정을 표시
 ```
 $ kubectl config view
+apiVersion: v1
+clusters:
+- cluster:
+    certificate-authority-data: DATA+OMITTED
+    server: https://0F09314124BCA15BB7DD397F222B7309.gr7.ap-northeast-3.eks.amazonaws.com
+  name: k8s-eks
+- cluster:
+    certificate-authority-data: DATA+OMITTED
+    server: https://192.168.100.11:6443
+  name: k8s-vbox
+contexts:
+- context:
+    cluster: k8s-eks
+    user: k8s-eks-admin
+  name: eks
+- context:
+    cluster: k8s-vbox
+    user: k8s-vbox-admin
+  name: k8s
+current-context: eks
+kind: Config
+preferences: {}
+users:
+- name: k8s-eks-admin
+  user:
+    exec:
+      apiVersion: client.authentication.k8s.io/v1alpha1
+      args:
+      - eks
+      - get-token
+      - --cluster-name
+      - k8s-eks
+      - --region
+      - ap-northeast-3
+      command: aws
+      env:
+      - name: AWS_STS_REGIONAL_ENDPOINTS
+        value: regional
+      interactiveMode: IfAvailable
+      provideClusterInfo: false
+- name: k8s-vbox-admin
+  user:
+    client-certificate-data: REDACTED
+    client-key-data: REDACTED
 ```
-![image](https://user-images.githubusercontent.com/86943561/132137569-1a973288-75d1-4d3a-bce6-6ac57a1b96ef.png)
 
 - 사용자 리스트 조회
 ```

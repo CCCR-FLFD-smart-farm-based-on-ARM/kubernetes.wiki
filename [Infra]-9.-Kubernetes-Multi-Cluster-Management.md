@@ -68,8 +68,8 @@ k8s-eks-admin k8s-vbox-admin
 ```
 $ kubectl config get-contexts
 CURRENT   NAME   CLUSTER    AUTHINFO         NAMESPACE
-*         eks    k8s-eks    k8s-eks-admin    
-          k8s    k8s-vbox   k8s-vbox-admin   
+          eks    k8s-eks    k8s-eks-admin    
+*         k8s    k8s-vbox   k8s-vbox-admin   
 ```
 
 - 현재 컨텍스트 출력

@@ -9,4 +9,6 @@
 ![image](https://user-images.githubusercontent.com/86943561/131571813-e9289071-ca62-4134-9e17-c15011b522b6.png)
 
 - 2차 수정
+    - V-raptor가 4대인 것을 고려
+    - 구성도의 의미가 좀 더 잘 전달 될 수 있도록 수정
 ![image](https://user-images.githubusercontent.com/86943561/131964420-4a934a38-4e35-4637-a613-76a2e964a603.png)

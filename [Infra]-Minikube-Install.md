@@ -74,5 +74,7 @@ replicaset.apps/nginx-6799fc88d8   1         1         1       2m21s   nginx    
 ```
 
 ### Minikube 중지 및 삭제
+```
 $ minikube stop
 $ minikube delete
+```

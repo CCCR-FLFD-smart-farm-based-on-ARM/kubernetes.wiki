@@ -49,10 +49,11 @@ $ kubectl config unset users.foo
 ```
 
 ## kubeconfig merge
-- 한 쪽 cluster의 config 파일에 또 다른 cluster의 config 내용을 병합
+- 한 쪽 cluster의 config에 또 다른 cluster의 config을 병합
    - clusters, contexts, users 영역의 내용 병합
-- vbox의 k8s cluster control plane에서 eks cluster를 생성하게 되면 자동으로 생성되는 cluster의 config 내용을 병합한다. 
-- kubeconfig merge 전
+- vbox의 k8s cluster control plane에서 eks cluster를 생성하게 되면 자동으로 생성되는 cluster의 config을 병합한다.
+- 이미 생성 된 eks cluster 병합하려면 병합하는 cluster의 config에 병합되는 cluster의 config을 추가한다.
+- kubeconfig merge 전 kubeconfig
 ```
 apiVersion: v1
 clusters:
@@ -75,7 +76,7 @@ users:
     client-key-data: REDACTED
 ```
 
-- kubeconfig merge 후
+- kubeconfig merge 후 kubeconfig
 ```
 apiVersion: v1
 clusters:

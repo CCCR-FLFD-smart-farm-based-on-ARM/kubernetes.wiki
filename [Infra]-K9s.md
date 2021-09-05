@@ -6,12 +6,11 @@
 
 ### Metric Server Install
 - k9s에서 k8s cluster의 metric을 monitoring 하기 위해 metric server 설치
-   - --kubelet-insecure-tls  옵션 추가
 ```
 wget https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
 ```
 - 생성 된 components.yaml 파일 수정 후 create
-
+   - --kubelet-insecure-tls  옵션 추가
 ```  
 ...
 apiVersion: apps/v1

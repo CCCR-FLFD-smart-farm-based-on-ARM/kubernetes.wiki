@@ -101,23 +101,42 @@ $ eksctl create cluster \
 - nodes: autoscaling을 통해서 instance를 종료해도 설정 된 개수 만큼 다시 instance가 만들어짐
 
 ### EKS 구축 확인
-- EKS 생성 중
-![eks cluster 생성 중](https://user-images.githubusercontent.com/86943561/132135192-36e42503-cba2-4d13-bd7f-cea32aba8379.png)
-
 - AWS에서 EC2 Instance 확인
-![생성 된 ec2 확인](https://user-images.githubusercontent.com/86943561/132132755-35af10d9-1c87-4913-9dd0-ac70fcc3956a.png)
+   - node : 3개
+   - cpu : 노드 당 2 cores
+   - memory : 노드 당 4GB
+   - OS : Amazon Linux 2
+   - disk : 100GB
+      - persist disk: 영구 디스크는 데스크톱이나 서버의 물리적 디스크처럼 인스턴스가 액세스할 수 있는 내구성 있는 네트워크 저장 장치
+![image](https://user-images.githubusercontent.com/86943561/132233272-0e896bc6-31a1-4312-a9e5-4333cd34a31e.png)
 
 - AWS에서 EKS Cluster 확인
 ![생성 된 eks cluster 확인](https://user-images.githubusercontent.com/86943561/132132789-2ef92cf4-bde1-4fb6-b6b2-f381c7e1f933.png)
 
-- kubectl 명령으로 설치 결과 확인
-![생성 된 node 확인](https://user-images.githubusercontent.com/86943561/132132781-c0b6b64c-3262-4f73-a2bb-c9b583106841.png)
+- eks cluster 확인
 
-- CLI 명령어 완성기능 추가
+![image](https://user-images.githubusercontent.com/86943561/132240205-fa194e28-b1e5-44b5-b4b2-72383e522146.png)
+
+- namespace, node 정보 확인
+
+![image](https://user-images.githubusercontent.com/86943561/132240172-bcdb448a-451c-4a4f-94ee-4a2db5c0ddf8.png)
+
+- 모든 namespace의 pod 확인
+
+![image](https://user-images.githubusercontent.com/86943561/132240290-428625f7-acb9-4be8-b4cf-e087c254ecb1.png)
+
+
+### EKS - 애플리케이션 배포
+- deployment 및 service 배포 후 확인
 ```
-$ source <(kubectl completion bash)
-$ echo "source <(kubectl completion bash)" >> ~/.bashrc
+kubectl create deployment hello --image=gcr.io/google-samples/hello-app:1.0
+kubectl expose deployment hello --type=LoadBalancer --port 8080
 ```
+- local k8s와 달리 metallb 없이도 loadbalancer 타입으로 external-ip가 할당 됨
+   - gke와는 달리 external-ip가 ip 주소가 아닌 dns 형식으로 할당
+![image](https://user-images.githubusercontent.com/86943561/132241010-6d9856c2-3d9a-42dd-9ac4-8c5ae0d93253.png)
+
+
 ### EKS 삭제
 ```
 $ eksctl delete cluster --name k8s-eks

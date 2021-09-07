@@ -11,4 +11,4 @@
 - 2차 수정
     - V-raptor가 4대인 것을 고려
     - 구성도의 의미가 좀 더 잘 전달 될 수 있도록 수정
-![image](https://user-images.githubusercontent.com/86943561/131964420-4a934a38-4e35-4637-a613-76a2e964a603.png)
+![image](https://user-images.githubusercontent.com/86943561/132202599-ed983242-99e0-4bc0-ad46-f718930a210d.png)

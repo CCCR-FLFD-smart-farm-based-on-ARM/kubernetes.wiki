@@ -1,4 +1,4 @@
-### 프로젝트 
+### 프로젝트 설계
 - 전체 설계도 
     - 초기 설계
 ![image](https://user-images.githubusercontent.com/86943561/131338778-1caca8f6-266b-49d4-8526-922f18bc302c.png)

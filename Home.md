@@ -17,3 +17,13 @@
 
    - Kubernetes Cluster
 ![image](https://user-images.githubusercontent.com/86943561/133290840-f11b86c5-fe32-4763-8ef4-b87783554858.png)
+
+### 프로젝트 구성도
+- Kubernets 구성도
+![image](https://user-images.githubusercontent.com/86943561/131343093-a9fd4bcf-f5e6-45fb-935d-97cb34782961.png)
+
+- 1차 수정
+![image](https://user-images.githubusercontent.com/86943561/131571813-e9289071-ca62-4134-9e17-c15011b522b6.png)
+
+- 2차 수정
+![image](https://user-images.githubusercontent.com/86943561/132202599-ed983242-99e0-4bc0-ad46-f718930a210d.png)

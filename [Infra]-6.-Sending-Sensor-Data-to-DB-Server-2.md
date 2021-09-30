@@ -4,19 +4,6 @@
     - 공유기에 장애가 발생해도 Kubernetes Clutser를 유지하기 위해 Private Network 설정이 필요 (Host-Only Network) 
 ![image](https://user-images.githubusercontent.com/86943561/131571813-e9289071-ca62-4134-9e17-c15011b522b6.png)
 
-### 네트워크 설정
-- 기존 VM 네트워크 설정
-    - Adapter 1 : NAT
-    - Adapter 2 : Host-Only
-- 변경 된 VM 네트워크 설정
-    - Adapter 1 : NAT (내부 네트워크를 구축하여 VM 간 통신)
-    - Adapter 2 : Bridge (Host로부터 IP 할당을 받아서 Host를 통해 외부 네트워크와 통신)
-    - Adapter 3 : Host-Only (공유기로부터 IP를 할당 받아서 공유기를 통해 외부 네트워크와 통신)
-![image](https://user-images.githubusercontent.com/86943561/131669197-ab990e51-77d2-4c11-bbcd-ddb5cf629fcd.png)
-
-- 기존 VM 네트워크에 Adapter를 추가하였는데 ip 할당이 되지 않는 문제가 있어서 Vagrantfile 수정 후 재배포 하였습니다.
-    - http://112.217.198.156:9000/CCCR-EDU/2021-FLFD/issue/10
-
 ### 데이터 전송
 - 사전준비 : Kubernetes Cluster에 InfluxDB 구축 및 설정
     - http://112.217.198.156:9000/CCCR-EDU/2021-FLFD/post/21 https://github.com/ndiepray/CCCR_FLFD/tree/main/InfluxDB/influxdb

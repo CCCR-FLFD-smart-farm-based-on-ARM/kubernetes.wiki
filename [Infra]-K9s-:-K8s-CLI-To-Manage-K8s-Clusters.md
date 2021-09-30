@@ -10,7 +10,7 @@
 wget https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
 ```
 - 생성 된 components.yaml 파일 수정 후 create
-   - --kubelet-insecure-tls  옵션 추가 : 인증서가 공인 기관에 승인 받지 않아서 안전하지 않기 때문에 보안 적으로 취약하지만 무시하겠다는 의미
+   - --kubelet-insecure-tls  옵션 추가 : 인증서가 공인 기관에 승인 받지 않아서 안전하지 않기 때문에 보안적으로 취약하지만 무시하겠다는 의미
 ```  
 ...
 apiVersion: apps/v1

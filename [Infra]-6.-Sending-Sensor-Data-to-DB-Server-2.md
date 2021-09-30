@@ -3,6 +3,8 @@
     - 데이터 전송을 위해 Kubernetes Cluster에 공유기를 통한 Public Network 설정이 필요 (Bridge Network)
     - 공유기에 장애가 발생해도 Kubernetes Clutser를 유지하기 위해 Private Network 설정이 필요 (Host-Only Network) 
 ![image](https://user-images.githubusercontent.com/86943561/131571813-e9289071-ca62-4134-9e17-c15011b522b6.png)
+- 수정
+![image](https://user-images.githubusercontent.com/86943561/135399869-b597eee1-8064-4aa9-ac59-d47ae8c2cc22.png)
 
 ### 데이터 전송
 - 사전준비 : Kubernetes Cluster에 InfluxDB 구축 및 설정

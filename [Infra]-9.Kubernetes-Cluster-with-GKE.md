@@ -58,7 +58,7 @@ $ gcloud container clusters create k8s-gke
    - kubeconfig에 새 context 정보가 등록
    - gcloud container clusters get-credentials {cluster-name} --zone=[zone name] --project=[project name]
 ```
-gcloud container clusters get-credentials k8s-gke --zone=asia-northeast3-a --project=quiet-rigging-325206```
+gcloud container clusters get-credentials k8s-gke --zone=asia-northeast3-a --project=quiet-rigging-325206
 ```
 - 생성 된 Instance 정보
    - node 3개
